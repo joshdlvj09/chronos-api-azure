@@ -16,7 +16,7 @@ app.use(express.urlencoded({ extended: false }));
 app.use('/api/usuarios', require('./routes/userRoutes'));
 app.use('/api/media', require('./routes/mediaRoutes'));
 
-app.get('/', (req, res) => res.json({ mensaje: 'API de Chronos funcionando ✅' }));
+app.get('/', (req, res) => res.json({ mensaje: 'API de Chronos funcionando ✅', version: '2.0', desplegado: 'Azure + GitHub Actions' }));
 
 app.use(errorHandler);
 
